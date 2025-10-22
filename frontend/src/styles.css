@@ -1,0 +1,18 @@
+body {
+  font-family: "Roboto", sans-serif;
+  background-color: #f9f9f9;
+  margin: 0;
+  padding: 0;
+}
+
+.MuiPaper-root {
+  padding: 24px;
+  border-radius: 12px;
+}
+
+.sigCanvas {
+  width: 100%;
+  max-width: 500px;
+  height: 200px;
+  touch-action: none; /* for proper touch devices drawing */
+}
